@@ -10,6 +10,9 @@ legacy JetBrains AI Assistant needs your attention.
 **Using JetBrains Air in IntelliJ IDEA 2026.3?** You don't need this plugin.
 Air has built-in notifications when an agent needs your attention.
 
+**Maintenance status.** This plugin is no longer actively maintained. It remains
+available on JetBrains Marketplace for legacy AI Assistant users.
+
 ## Use Case
 
 You start a development task, ask an AI Agent to do the work, then minimize the IDE, or switch to another app while it runs.
