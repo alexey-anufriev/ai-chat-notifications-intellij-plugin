@@ -4,8 +4,11 @@
 ![JetBrains Plugin Downloads](https://img.shields.io/jetbrains/plugin/d/com.alexey-anufriev.ai-chat-notifications-intellij-plugin)
 ![JetBrains Plugin Rating](https://img.shields.io/jetbrains/plugin/r/rating/com.alexey-anufriev.ai-chat-notifications-intellij-plugin)
 
-AI Chat Notifications is an IntelliJ Platform Plugin that shows a desktop notification
-when an AI Coding Agent that runs in the IDE needs your attention.
+AI Chat Notifications shows desktop notifications when a coding agent in the
+legacy JetBrains AI Assistant needs your attention.
+
+**Using JetBrains Air in IntelliJ IDEA 2026.3?** You don't need this plugin.
+Air has built-in notifications when an agent needs your attention.
 
 ## Use Case
 
